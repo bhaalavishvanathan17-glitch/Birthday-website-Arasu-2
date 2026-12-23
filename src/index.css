@@ -1,0 +1,190 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Sacramento&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-cormorant: "Cormorant Garamond", serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-handwriting: "Dancing Script", cursive;
+
+  /* Luxury Emerald + Gold + Black Palette */
+  --color-emerald-deep: #062C24;
+  --color-forest-dark: #0B3D2E;
+  --color-card-green: #102E25;
+  --color-rich-black: #080B09;
+  --color-gold: #D4AF37;
+  --color-gold-metallic: #D4AF37;
+  --color-gold-champagne: #F5D98E;
+  --color-warm-white: #F5F5ED;
+  --color-soft-sage: #B7C9BC;
+  --color-cream: #F5F5ED;
+}
+
+/* Custom Base Overrides & Mobile Safe Area Handling */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #062C24;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+  color: #F5F5ED;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+#root {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-inline: none !important;
+  text-align: left !important;
+  min-height: 100vh;
+  display: block !important;
+  overflow-x: hidden;
+}
+
+/* Mobile Safe Area Padding & Utility Classes */
+.pb-safe {
+  padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+}
+
+.pt-safe {
+  padding-top: calc(1rem + env(safe-area-inset-top, 0px));
+}
+
+.bottom-safe {
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+}
+
+.top-safe {
+  top: calc(1rem + env(safe-area-inset-top, 0px));
+}
+
+/* Minimum 44px Touch Target */
+.touch-target {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.font-handwriting {
+  font-family: "Dancing Script", cursive;
+}
+
+/* Luxury Emerald + Black Glassmorphism Utilities */
+.glass {
+  background: rgba(16, 46, 37, 0.58);
+  backdrop-filter: blur(22px) saturate(135%);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.45);
+}
+
+.glass-dark {
+  background: rgba(8, 11, 9, 0.8);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.6);
+}
+
+.luxury-card {
+  background: linear-gradient(145deg, rgba(16, 46, 37, 0.82), rgba(8, 11, 9, 0.88));
+  backdrop-filter: blur(22px) saturate(135%);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(245, 217, 142, 0.12);
+}
+
+.bg-radial-glow {
+  background: radial-gradient(circle at 50% 45%, rgba(212, 175, 55, 0.18) 0%, rgba(11, 61, 46, 0.35) 45%, transparent 75%);
+}
+
+/* Button Light Sweep Effect */
+.shine-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-btn::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent 30%,
+    rgba(245, 217, 142, 0.35) 50%,
+    transparent 70%
+  );
+  transform: rotate(30deg);
+  animation: shine-sweep 4s infinite linear;
+}
+
+@keyframes shine-sweep {
+  0% { transform: translateX(-100%) rotate(30deg); }
+  20%, 100% { transform: translateX(100%) rotate(30deg); }
+}
+
+/* Luxury Gold Border Glow Animation */
+@keyframes liquid-glow {
+  0% { border-color: rgba(212, 175, 55, 0.65); box-shadow: 0 0 18px rgba(212, 175, 55, 0.35); }
+  33% { border-color: rgba(245, 217, 142, 0.7); box-shadow: 0 0 22px rgba(245, 217, 142, 0.35); }
+  66% { border-color: rgba(16, 185, 129, 0.55); box-shadow: 0 0 18px rgba(16, 185, 129, 0.25); }
+  100% { border-color: rgba(212, 175, 55, 0.65); box-shadow: 0 0 18px rgba(212, 175, 55, 0.35); }
+}
+
+.liquid-border {
+  animation: liquid-glow 4s ease-in-out infinite;
+}
+
+/* Stationery Parchment Effect for Bestie Letter & Open When */
+.stationery-paper {
+  background: linear-gradient(to bottom, #FAF7EE, #F3ECD8);
+  color: #0B2B22;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.75), inset 0 0 80px rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.65);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080B09;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F5D98E;
+}
+
+::selection {
+  background-color: #D4AF37;
+  color: #080B09;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-delay: 0s !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
