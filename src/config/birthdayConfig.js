@@ -27,8 +27,8 @@ export const birthdayConfig = {
   music: {
     title: "Our Friendship Playlist 🎵",
     artist: "For Harini • Curated by Arasu",
-    file: "Kadhaippoma(KoshalWorld.Com).mp3",
-    coverImage: "/Assets/1st photo Jan 5.jpg"
+    file: "/Assets/Kadhaippoma(KoshalWorld.Com).mp3",
+    coverImage: "/Assets/Profileimage.jpeg"
   },
 
   ourSongSection: {

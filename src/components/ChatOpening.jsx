@@ -12,7 +12,7 @@ export default function ChatOpening({ onComplete }) {
   const chatContainerRef = useRef(null);
 
   const profileName = birthdayConfig.profileName || "Arasu";
-  const profileImage = birthdayConfig.profileImage || "/Assets/1st photo Jan 5.jpg";
+  const profileImage = birthdayConfig.profileImage || "/Assets/Profileimage.jpeg";
 
   const chatList = birthdayConfig.chatMessages || [
     { sender: "them", text: "Hey Soda Pottii... ✨", delay: 800 },
