@@ -34,7 +34,7 @@ export const birthdayConfig = {
   ourSongSection: {
     title: "Our Friendship Playlist 🎵",
     subtitle: "A soundtrack for good vibes, nonstop banter, and our best-friend moments.",
-    explanation: "Every time this plays, it reminds me of our chaotic conversations, spontaneous theatre hangouts, inside jokes, and the kind of carefree laughter that instantly fixes a rough day. Consider this the official theme song of our friendship, Soda Pottii!",
+    explanation: "உன்னோடு நானும் போன தூரம் யாவும் நெஞ்சில",
     memory: "Good music, better company, and zero boring moments."
   },
 
